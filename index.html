@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Christmas gifts for someone who has everything</title>
 <link rel="canonical" href="https://drewhoover.com/gift-lookbook/">
-<meta name="description" content="77 Christmas gifts under $75, from a wind-up butterfly to six months of secret messages by mail.">
+<meta name="description" content="Christmas gifts under $75, from a pair of Romanian banknotes to a notebook patterned after the paving stones of Lisbon.">
 <meta property="og:title" content="Christmas gifts for someone who has everything">
 <meta property="og:url" content="https://drewhoover.com/gift-lookbook/">
 <meta property="og:type" content="website">
@@ -39,6 +39,10 @@ h2{color:var(--ink);font-size:32px;border-top:1px solid;padding:13px 0;letter-sp
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 article,.info{display:flex;flex-direction:column;background:var(--bg);color:var(--ink)}
 img{display:block;width:100%;height:216px;object-fit:contain;background:white;padding:12px}
+.pair{display:flex;background:white;align-items:center}
+.pair img{width:50%;padding:4px}
+.pair-links{display:flex;gap:6px}
+.pair-links a{flex:1}
 .title{display:flex;justify-content:space-between;align-items:baseline;gap:6px;padding:17px 17px 0}
 h3{font-size:24px;line-height:1.1;letter-spacing:-.025em}
 b{font:600 15px system-ui;white-space:nowrap}
@@ -59,6 +63,10 @@ img{width:87px;height:87px;padding:5px}
 .top[aria-expanded=false]+.info{display:none}
 .top[aria-expanded=true]{flex-wrap:wrap}
 .top[aria-expanded=true] img{width:100%;height:215px}
+.top[aria-expanded=false] .pair img:first-child{width:87px}
+.top[aria-expanded=false] .pair img+img{display:none}
+.top[aria-expanded=true] .pair{width:100%}
+.top[aria-expanded=true] .pair img{width:50%}
 }
 </style></head>
 <body>
@@ -70,7 +78,7 @@ img{width:87px;height:87px;padding:5px}
 </svg>
 <small><a href="https://github.com/DrewHoo/shopping-lookbook">A shopping lookbook</a> &nbsp; / &nbsp; Gifts under $75</small>
 <h1>Christmas gifts for someone<br>who has everything</h1>
-<p>Has anyone checked whether they have a volcano that appears when you spin it?</p>
+<p>What do you miss about a place once you’ve gone home? Sometimes it’s the pattern of the stones underfoot.</p>
 <p style="font:13px system-ui;margin-top:12px" id="count"></p>
 <nav aria-label="Gift sections"></nav>
 </header>
@@ -90,13 +98,176 @@ const original=[
 ['Brix JarKey','8.99','The Kitchen Nashville','For vacuum-sealed jars','Slip the end under the lip of the lid and lift just until it pops. You can twist the lid off without wrestling the jar.',"https://thekitchennashville.com/products/jarkey","https://thekitchennashville.com/cdn/shop/files/IMG_0857.jpg?v=1791343808"],
 ]],
 ['Little everyday comforts',[
+["Close Encounters socks","26","Darn Tough","Cushioned merino blend · Eclipse","Proper hiking socks with a flying saucer on them. Check the shoe-size chart before ordering.","https://darntough.com/products/mens-merino-wool-close-encounters-micro-crew-cushioned-midweight-hiking-socks","https://cdn.shopify.com/s/files/1/1354/8177/files/5014_Eclipse_1-2100x2100-af792592-f821-44ff-849c-540dfdd5743b_f89ade1e-91b5-426c-9f81-c3c76fe79ad4.png?v=1762303269&width=640"],
 ['Half-cup Souper Cubes','22','Souper Cubes','Six portions · Silicone · Kale','A big pot of soup can be a lot of the same lunch. Freeze it in half cups and take out just enough for a mug or a bowl.',"https://www.soupercubes.com/products/silicone-food-freezer-trays?variant=46888560132322","https://www.soupercubes.com/cdn/shop/files/Half_cup_Individual_Trays_Kale.jpg?v=1763766952&width=800"],
 ['The Beacon','39.99','Ruffwear','Rechargeable · Waterproof','Clip it to the dog’s collar before the last walk of the evening. You can see exactly which shrub deserves another five minutes.',"https://ruffwear.com/products/the-beacon-safety-dog-light","https://ruffwear.com/cdn/shop/products/55103-The-Beacon-Clear-Lake-Front-Off_882x589.png?v=1735916269"],
 ['Original Cooling Towel','12.74','Mission','10 × 33 in · Mission Blue · Final sale','If they often feel too warm, this is small enough to bring along on a walk. Wet it, wring it out and drape it around the neck.',"https://www.mission.com/products/original-cooling-towel","https://www.mission.com/cdn/shop/files/107100MIS_towel_blue_front_ALT-1_1_42e07a48-47ec-4f11-8699-5aebf2f65522.jpg?v=1763407963"]
 ]]]
 const additions=[
  [
-  "Open these first",
+  "Romania",
+  [
+   [
+    "10,000 lei and one leu",
+    "7",
+    "Currency Banknotes",
+    "Two Romanian banknotes · $5 + $2",
+    "In July 2005, 10,000 old lei became one new leu. Put these two notes side by side in a card. Same historian, same cathedral, very different numbers. The dealer listed one of each.",
+    "https://www.currencybanknotes.com/banknotedetail.php?id=10785",
+    "https://www.currencybanknotes.com/images/smallromania10000leip112.jpg",
+    "https://www.currencybanknotes.com/banknotedetail.php?id=12237",
+    "https://www.currencybanknotes.com/images/smallromania1leup117.jpg"
+   ],
+   [
+    "A dish from Horezu",
+    "40",
+    "Pandora’s Santa Fe",
+    "Maria Stefanescu · 7 inches",
+    "The clay and the glaze colors come from the hills around Horezu. Pick a pattern from the numbered photos. I like the fine green spokes on S-1.",
+    "https://pandorasantafe.shop/products/pottery-handmade-in-romania-7-diameter",
+    "https://cdn.shopify.com/s/files/1/0594/2945/4022/files/Screenshot2026-07-17at10.34.31PM.png?v=1784350056"
+   ],
+   [
+    "The Making of Mămăligă",
+    "24.95",
+    "Kitchen Arts & Letters",
+    "Alex Drace-Francis · Food history",
+    "How did a grain from the Americas become so thoroughly Romanian? The author follows the trade in maize all the way to a pot of polenta.",
+    "https://www.kitchenartsandletters.com/products/the-making-of-mamaliga-transimperial-recipes-for-a-romanian-national-dish",
+    "https://www.kitchenartsandletters.com/cdn/shop/files/dracefrancis_cover_1200x1200.jpg?v=1725642384"
+   ]
+  ]
+ ],
+ [
+  "Pau & the Pyrenees",
+  [
+   [
+    "Vue du château de Pau",
+    "24.99",
+    "Historic Pictoric",
+    "Joseph Vigier · 12 × 8 in · Print only",
+    "The bridge and its reflection almost make a row of circles. I’d look for a recent photo taken from the same bank of the Gave de Pau and frame the two together.",
+    "https://historicpictoric.com/products/photo-print-joseph-vigier-vue-du-chateau-de-pau-vintage-wall",
+    "https://historicpictoric.com/cdn/shop/products/406808_1wmrk.jpg?v=1683157047"
+   ],
+   [
+    "Le Béret Français",
+    "38",
+    "French Wink",
+    "Merino wool · Fits 54–61 cm",
+    "The beret has roots in Béarn, the region around Pau. This one is made over in Bayonne. I’d go with black.",
+    "https://www.frenchwink.com/products/le-beret-francais-classic-beret-24-colors",
+    "https://cdn.shopify.com/s/files/1/0062/1808/8503/files/86b9b4bbd255087e9037d12bade45a0ac6b197129474fc4f11968d97bb51007b.jpg?v=1782138405"
+   ],
+   [
+    "Allée of Trees, Pau",
+    "24.99",
+    "Historic Pictoric",
+    "W. H. Guebhard · 8 × 12 in · Print only",
+    "A long, shady walk in a nineteenth-century photograph. I’d give this to someone who spent enough time in Pau to have a favorite way home.",
+    "https://historicpictoric.com/products/photo-print-w-h-guebhard-allee-trees-pau-vintage-wall-art",
+    "https://historicpictoric.com/cdn/shop/products/406314_1wmrk.jpg?v=1683491480"
+   ]
+  ]
+ ],
+ [
+  "Portugal",
+  [
+   [
+    "Calçada notebook",
+    "15",
+    "Portugalia Marketplace",
+    "Terra Lusa · A5 · 200 blank pages",
+    "The pattern comes from the pavement in Lisbon’s Praça Duque de Terceira. Slip a photo of the square into the inside pocket.",
+    "https://portugaliamarketplace.com/products/terra-lusa-portuguese-stone-pavement-notebook",
+    "https://cdn.shopify.com/s/files/1/0407/8819/7533/files/PRODUCTRESIZE-2025-03-12T114932.069.png?v=1741794580"
+   ],
+   [
+    "Santa Luzia umbrella",
+    "30",
+    "Portugalia Marketplace",
+    "Terra Lusa · 24 cm folded",
+    "The blue figures come from the tiles at Lisbon’s Santa Luzia lookout. A familiar bit of the city overhead on a wet day.",
+    "https://portugaliamarketplace.com/products/single-figure-tile-umbrella",
+    "https://cdn.shopify.com/s/files/1/0407/8819/7533/files/PRODUCT_RESIZE_-_2025-03-12T133426.414.png?v=1742563693"
+   ],
+   [
+    "Sardine dish soap",
+    "17",
+    "Portugalia Marketplace",
+    "Castelbel · 150 g bar",
+    "The sardines are on the wrapper. The soap smells of lemon and sea salt. Rub a wet dish brush across the bar to get a lather.",
+    "https://portugaliamarketplace.com/products/castelbel-sardine-dishwashing-soap",
+    "https://cdn.shopify.com/s/files/1/0407/8819/7533/files/1500x1500_26_c3f55e09-8c74-4e50-92c8-f08e5cca771b.png?v=1776801444"
+   ]
+  ]
+ ],
+ [
+  "Mexico",
+  [
+   [
+    "Comal de barro",
+    "55",
+    "Masienda",
+    "Oaxaca · Hand-shaped clay",
+    "Doña Victoria makes these in Tiltepec on the Oaxacan coast. A lovely gift for a cook who already warms tortillas straight on the burner. The clay is fragile.",
+    "https://masienda.com/products/traditional-comal",
+    "https://cdn.shopify.com/s/files/1/0602/7483/5605/products/cookware.tradcomal.01.png?v=1668540087"
+   ],
+   [
+    "Handblown water carafe",
+    "50",
+    "Verve Culture",
+    "Mexico · Recycled glass · Orange",
+    "Choose the one on the right. The orange spiral marks the narrowest part of the neck, just where your hand goes to pour.",
+    "https://www.verveculture.com/products/handblown-glass-carafe-white",
+    "https://cdn.shopify.com/s/files/1/0046/2553/0951/files/Handblown_Glass_Carafe-3.jpg?v=1722549862"
+   ],
+   [
+    "Vitamina T",
+    "35",
+    "Masienda",
+    "Fermín Núñez & Jorge Gaviria · Hardcover",
+    "Tacos, tortas, tamales. The title is a Mexican joke about a whole food group that starts with T. Inside are more than a hundred recipes.",
+    "https://masienda.com/products/vitamina-t",
+    "https://cdn.shopify.com/s/files/1/0602/7483/5605/files/vitaminat-01_3f0fba43-cf1a-49d2-8a66-52f8da200faf.png?v=1775163659"
+   ]
+  ]
+ ],
+ [
+  "Brazil",
+  [
+   [
+    "Rio de Janeiro in 1900",
+    "39.99",
+    "Historic Pictoric",
+    "24 × 14 in · Map reproduction",
+    "For someone who knows Rio, I’d put a sheet of tracing paper over this map and ask them to draw the shoreline as they remember it.",
+    "https://historicpictoric.com/products/historic-1900-map-planta-da-cidade-do-rio-de-janeiro",
+    "https://historicpictoric.com/cdn/shop/products/5149301.jpg?v=1683222717"
+   ],
+   [
+    "Churrasco tongs",
+    "14.95",
+    "Tramontina",
+    "Stainless steel · Wood handles",
+    "Long enough to reach across a hot grill. I’d wrap these with a note promising to come over and do the grilling.",
+    "https://www.tramontina.com/products/churrasco-bbq-tongs-with-wood-handle",
+    "https://cdn.shopify.com/s/files/1/0745/3533/8294/files/Churrasco_18.6_Inch_Stainless_Steel_Tongs_with_Wood_Handle_80905002.jpg?v=1759176917"
+   ],
+   [
+    "Samba",
+    "28",
+    "Book Larder",
+    "Giselle Makinde · Metric recipes",
+    "After moving to Ireland, Makinde went back to the food her mother and grandmother cooked in Brazil. I’d start by looking for the dish I missed most.",
+    "https://booklarder.com/products/samba-a-celebration-of-brazilian-cuisine",
+    "https://booklarder.com/cdn/shop/files/samaba_1200x1200.jpg?v=1776979988"
+   ]
+  ]
+ ],
+ [
+  "Small surprises",
   [
    [
     "Mount Fuji spinning top",
@@ -133,15 +304,6 @@ const additions=[
     "Wind it up and tuck it in a Christmas card. I’d arrange to be in the room when the card gets opened.",
     "https://www.artofplay.com/products/magic-flying-butterfly",
     "https://cdn.shopify.com/s/files/1/0200/7616/products/FlyingButterfly-Blue.png?v=1636418146&width=640"
-   ],
-   [
-    "Globe ice lanterns",
-    "19.99",
-    "Wintercraft",
-    "Starter kit · Makes six",
-    "The mold is a balloon. Freeze a shell of water around the outside, pour out the middle and put a light inside. Lovely down a front walk.",
-    "https://www.wintercraft.com/products/starter-kit",
-    "https://cdn.shopify.com/s/files/1/0669/9969/products/wcstarterkitcover6balloons1800px300dpi.jpg?v=1637946936&width=640"
    ],
    [
     "Good Movies as Old Books",
@@ -310,56 +472,6 @@ const additions=[
     "Wrap this book using a fold from inside it. Give the recipient a fighting chance by skipping the ribbon.",
     "https://shop.getty.edu/products/origami-gift-wrap",
     "https://cdn.shopify.com/s/files/1/0130/8502/files/9798897080298_a.jpg?v=1789496482&width=640"
-   ]
-  ]
- ],
- [
-  "Make a little noise",
-  [
-   [
-    "Synth-a-Sette",
-    "58",
-    "Art of Play",
-    "Build a pocket analog synthesizer",
-    "Put together a working synth the size of a cassette. Then see how long it takes to find the sound of a spaceship landing.",
-    "https://www.artofplay.com/products/synth-a-sette-pocket-analog-synth-kit",
-    "https://cdn.shopify.com/s/files/1/0200/7616/files/synth1.png?v=1783010354&width=640"
-   ],
-   [
-    "Van Gogh music box",
-    "14.95",
-    "Getty",
-    "Irises · Beethoven’s Für Elise",
-    "Turn the crank with the box resting on a wooden table. Then lift it off and listen to the difference.",
-    "https://shop.getty.edu/products/van-gogh-irises-music-box",
-    "https://cdn.shopify.com/s/files/1/0130/8502/products/58001M_musicbox_b.jpg?v=1604526303&width=640"
-   ],
-   [
-    "Stylophone",
-    "39",
-    "Art of Play",
-    "Mini synth · Stylus keyboard",
-    "Slide the stylus up the keys for an excellent bit of retro science fiction. Try the opening of a familiar tune very slowly.",
-    "https://www.artofplay.com/products/s-1-stylophone-pocket-synthesizer",
-    "https://cdn.shopify.com/s/files/1/0200/7616/files/StylophonePocketSynthesizer-profile.png?v=1699457906&width=640"
-   ],
-   [
-    "Build a music box",
-    "30",
-    "Kikkerland",
-    "Four tunes · Mini screwdriver",
-    "The screwdriver is shaped like a violin. Half the fun is seeing what has to happen for one little note to play.",
-    "https://kikkerland.com/products/build-your-own-music-box",
-    "https://cdn.shopify.com/s/files/1/1140/3964/files/1261-A_2_1ca5ab2c-fe83-4aaa-a18c-fb55ae32a965.jpg?v=1785795935&width=640"
-   ],
-   [
-    "Machines",
-    "65",
-    "Art of Play",
-    "Jean-Michel Jarre · Electronic music",
-    "A tour of electronic music through the instruments that made it. Put a record on and go looking for the machine you’re hearing.",
-    "https://www.artofplay.com/products/machines-a-history-of-electronic-music",
-    "https://cdn.shopify.com/s/files/1/0200/7616/files/machines-history-of-lectronic-music_0000_cover.png?v=1795453832&width=640"
    ]
   ]
  ],
@@ -580,15 +692,6 @@ const additions=[
     "https://cdn.shopify.com/s/files/1/1976/6345/files/ACC711.png?v=1776788895&width=640"
    ],
    [
-    "Moon night-light",
-    "9",
-    "Kikkerland",
-    "Plug-in LED",
-    "Put the moon near the floor in a dark hallway. Just enough moon for a midnight trip to the kitchen.",
-    "https://kikkerland.com/products/night-light-moon",
-    "https://cdn.shopify.com/s/files/1/1140/3964/files/LP28_b1e24755-c6cc-4c5c-a8f8-bd264fcb30f3.jpg?v=1785797099&width=640"
-   ],
-   [
     "Christmas fir soap",
     "11",
     "Juniper Ridge",
@@ -596,65 +699,6 @@ const additions=[
     "Pine needles in the house without having to vacuum them up in February.",
     "https://juniperridge.com/products/christmas-fir-bar-soap",
     "https://cdn.shopify.com/s/files/1/0755/5363/6674/files/gadqcffuvosplypot8zdwjpf7zlz.png?v=1722353521&width=640"
-   ]
-  ]
- ],
- [
-  "Outside for a bit",
-  [
-   [
-    "The night sky in a fan",
-    "19",
-    "Kikkerland",
-    "88 constellations · UV flashlight",
-    "Fan out the cards and light up the pattern you’re looking for. Start with one you can already find overhead.",
-    "https://kikkerland.com/products/constellation-swatch-uv-flashlight",
-    "https://cdn.shopify.com/s/files/1/1140/3964/files/GG275_1_c839178c-bc35-4cd4-a782-76d98220314c.jpg?v=1785796701&width=640"
-   ],
-   [
-    "Close Encounters socks",
-    "26",
-    "Darn Tough",
-    "Cushioned merino blend · Eclipse",
-    "Proper hiking socks with a flying saucer on them. Check the shoe-size chart before ordering.",
-    "https://darntough.com/products/mens-merino-wool-close-encounters-micro-crew-cushioned-midweight-hiking-socks",
-    "https://cdn.shopify.com/s/files/1/1354/8177/files/5014_Eclipse_1-2100x2100-af792592-f821-44ff-849c-540dfdd5743b_f89ade1e-91b5-426c-9f81-c3c76fe79ad4.png?v=1762303269&width=640"
-   ],
-   [
-    "Headlamp beanie",
-    "18",
-    "Kikkerland",
-    "Rechargeable LED",
-    "Both hands stay free for carrying things in from the car, which is usually when the porch light gives out.",
-    "https://kikkerland.com/products/rechargeable-light-up-beanie",
-    "https://cdn.shopify.com/s/files/1/1140/3964/files/FL68_2_3dcc1fdc-62ad-467e-8fd9-ef70e2db0421.jpg?v=1785796550&width=640"
-   ],
-   [
-    "Hawks in Flight",
-    "25",
-    "Bird Collective",
-    "Black bandana",
-    "A whole collection of raptor silhouettes. Spread it on a picnic table and compare the shape of the wings overhead.",
-    "https://www.birdcollective.com/products/hawks-in-flight-bandana",
-    "https://cdn.shopify.com/s/files/1/0251/1126/5366/files/hawks-in-flight-bandana-3156910.webp?v=1795783693&width=640"
-   ],
-   [
-    "Morse code light",
-    "22.50",
-    "Kikkerland",
-    "Metal flashlight · Hanging hook",
-    "Agree on a signal for “come outside” and send it across the yard. Two lights make a conversation.",
-    "https://kikkerland.com/products/huckleberry-morse-code-light",
-    "https://cdn.shopify.com/s/files/1/1140/3964/files/HB16_1_51fe4f75-a1a1-4f3a-880a-0e3c224461e1.jpg?v=1785796768&width=640"
-   ],
-   [
-    "Wooden magnifier",
-    "25",
-    "Kikkerland",
-    "Beechwood · 3×",
-    "Take it to a patch of lichen on a stone wall. There’s quite a landscape down there.",
-    "https://kikkerland.com/products/wood-magnifier",
-    "https://cdn.shopify.com/s/files/1/1140/3964/files/MG58_1_4714a21c-7870-4ce3-acd3-c0a3e617e13a.jpg?v=1785797145&width=640"
    ]
   ]
  ],
@@ -786,13 +830,18 @@ for(const [title,items] of shelves){
  shelf.id='section-'+nav.children.length
  nav.insertAdjacentHTML('beforeend',`<a href="#${shelf.id}">${title}</a>`)
  shelf.innerHTML=`<h2>${title}</h2><div class="grid"></div>`
- for(const [name,price,shop,spec,note,url,image] of items){
+ for(const [name,price,shop,spec,note,url,image,secondUrl,secondImage] of items){
   const card=document.createElement('article')
   card.id='gift-'+(++serial)
   card.dataset.price=price
   card.innerHTML=`<div class="top"><img src="${image}" alt=""><div class="title"><h3>${name}</h3><b>$${price}</b></div></div><div class="info"><small>${spec}</small><p>${note}</p><a class="buy" href="${url}" target="_blank" rel="noopener">Shop ${shop} ↗</a></div>`
   const top=card.firstElementChild
-  top.querySelector('img').loading='lazy'
+  if(secondUrl){
+   top.querySelector('img').outerHTML=`<div class="pair"><img src="${image}" alt="10,000 lei, 2000"><img src="${secondImage}" alt="One leu, 2005"></div>`
+   card.querySelector('.buy').outerHTML=`<div class="pair-links"><a class="buy" href="${url}" target="_blank" rel="noopener">2000 · $5 ↗</a><a class="buy" href="${secondUrl}" target="_blank" rel="noopener">2005 · $2 ↗</a></div>`
+   card.querySelector('small').textContent=`${shop} · Two notes`
+  }
+  for(const img of top.querySelectorAll('img'))img.loading='lazy'
   function sync(){
    if(mobile.matches){top.setAttribute('role','button');top.tabIndex=0;top.setAttribute('aria-expanded','false')}
    else for(const attr of ['role','tabindex','aria-expanded'])top.removeAttribute(attr)
